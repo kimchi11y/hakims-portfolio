@@ -59,11 +59,11 @@ export const personalData: PersonalData = {
     first: "Hakim",
     last: "Razak",
   },
-  title: "Computer Science Student | Software Engineer Intern Candidate",
-  bio: "Computer Science student at International Islamic University Malaysia, seeking a six-month (February – August 2027) software engineering internship in Kuala Lumpur. Experienced in contributing to web application projects, troubleshooting backend APIs and coordinating development tasks with client communication. Eager to contribute to real-world software projects while strengthening skills in full-stack development and DevOps.",
-  shortBio: "Computer Science student at IIUM seeking a six-month software engineering internship (February – August 2027), building full-stack web applications with React, ASP.NET Core and SvelteKit.",
+  title: "Computer Science Student | Software Engineering Intern Candidate",
+  bio: "Computer Science student at International Islamic University Malaysia (Network & Security, CGPA 3.68), seeking a six-month software engineering internship in Melaka or Kuala Lumpur from February 2027. Builds, debugs and deploys secure full-stack web applications with React/TypeScript, ASP.NET Core (C#) and Python FastAPI, backed by automated testing and CI/CD. Experienced in gathering client requirements, coordinating Agile sprints and teaching Git/GitHub to 40+ students.",
+  shortBio: "Computer Science student at IIUM seeking a six-month software engineering internship from February 2027, building full-stack web applications with React/TypeScript, ASP.NET Core and FastAPI.",
   email: "abdulhakim0401@gmail.com",
-  location: "Kuala Lumpur, Malaysia",
+  location: "Melaka & Kuala Lumpur, Malaysia",
   resume: {
     pdf: "/resume/abdul-hakim-resume.pdf",
     docx: "/resume/abdul-hakim-resume.docx",
@@ -72,22 +72,40 @@ export const personalData: PersonalData = {
 
 export const projectsData: Project[] = [
   {
+    id: 4,
+    title: "Senabayu – Homestay Booking System",
+    description:
+      "Built a booking REST API with EF Core and PostgreSQL, featuring JWT-secured admin endpoints, rate limiting and OpenAPI/Swagger docs, shipped to Azure Container Apps through GitHub Actions. The React/TypeScript front end and admin dashboard call it through a client generated from the OpenAPI spec and deploy on Cloudflare Pages.",
+    link: "https://senabayu-demo.hakimrazak.com",
+    images: ["/senabayu.png"],
+    tags: ["ASP.NET Core", "C#", "EF Core", "PostgreSQL", "React", "TypeScript", "Docker", "Azure"],
+  },
+  {
+    id: 5,
+    title: "ForenScreen – Image Evidence Verification",
+    description:
+      "Final year project: a web app that checks whether screenshot or image evidence matches a registered original and flags signs of tampering. A FastAPI backend registers originals with SHA-256 and perceptual hashes in PostgreSQL to find near-duplicate matches, and runs forensic checks such as Error Level Analysis, shown side by side in a React dashboard.",
+    link: "https://github.com/kimchi11y/forenscreen-backend",
+    images: ["/forenscreen.png"],
+    tags: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "React", "Tailwind CSS"],
+  },
+  {
     id: 3,
     title: "Places We've Been",
     description:
-      "Built a private family travel scrapbook: an interactive 3D globe of every trip with journals, photo walls and vlogs. Runs as a Cloudflare Worker on D1 and R2, with an admin trip editor that strips photo GPS data in the browser and Cloudflare Access sign-in limiting the site to family.",
+      "Top 10 showcase project at JomLaunch 2026. An open-source family travel scrapbook: an interactive D3 globe that flies to each trip and draws its route, with journals, stories and vlogs, running free on Cloudflare. Photos are re-drawn in the browser so GPS never leaves the device, and the build fails if any location leaks.",
     link: "https://places-weve-been-site.abdulhakim0401.workers.dev/",
     images: ["/places-weve-been.png"],
     tags: ["Astro", "React", "TypeScript", "D3", "Drizzle ORM", "Cloudflare Workers"],
   },
   {
     id: 1,
-    title: "Personal Portfolio Website",
+    title: "Personal Portfolio & Blog",
     description:
-      "Developed and deployed a personal portfolio website using Next.js on a DigitalOcean Droplet, containerised with Docker and shipped through a GitHub Actions CI/CD workflow on every push to main.",
+      "This site: a Next.js and MDX portfolio and blog, served from Cloudflare Workers after migrating off a Docker/Nginx DigitalOcean VPS to cut hosting costs. CI runs linting, Vitest and Playwright tests.",
     link: "https://hakimrazak.com",
     images: ["/portfolio.png"],
-    tags: ["Next.js", "Docker", "GitHub Actions", "DigitalOcean", "Cloudflare"],
+    tags: ["Next.js", "TypeScript", "MDX", "Cloudflare Workers", "GitHub Actions", "Vitest", "Playwright"],
   },
   {
     id: 2,
@@ -106,23 +124,22 @@ export const experienceData: ExperienceEntry[] = [
     company: "DeTA Technologies",
     role: "Freelance Software Developer",
     type: "Project-Based",
-    date: "May 2025 – April 2026",
+    date: "May 2025 – Apr 2026",
     bullets: [
-      "Project Coordination: Coordinated sprint schedules for two developers working on a Laravel-based government web application, tracked feature progress, demonstrated the application to the client and documented requested changes during online meetings.",
-      "Web Application Development: Contributed to a web application prototype built with SvelteKit intended to modernise a university engineering internship platform, with deployment for demonstration.",
-      "Backend Troubleshooting: Set up and investigated issues in an ASP.NET Core Web API project supporting a Next.js application with active users.",
+      "Project Coordination: Coordinated Agile sprints for two developers on a Laravel government web application, tracked feature progress, demonstrated builds to the client and gathered and documented change requirements.",
+      "Web Development: Contributed to a SvelteKit prototype to modernise a university engineering internship platform, deployed for demonstration.",
+      "Backend Troubleshooting: Set up and debugged issues in an ASP.NET Core Web API serving a Next.js application with active users.",
     ],
   },
   {
     id: 2,
     company: "Motion U",
-    role: "Technical Operations Officer",
+    role: "Project Manager (Technical Programme) & Technical Operations Officer",
     type: "Club-Member",
     date: "Dec 2025 – Present",
     location: "International Islamic University Malaysia",
     bullets: [
-      "Organised and participated in technical activities and collaborative software development initiatives.",
-      "Facilitate hands-on technical workshops on Git/GitHub, version control, fullstack and collaborative development, upskilling 40+ students.",
+      "Led planning of club technical initiatives across logistics and development teams; ran hands-on Git/GitHub and full-stack workshops for 40+ students.",
     ],
   },
 ];
@@ -131,32 +148,37 @@ export const skillsData: Skill[] = [
   {
     number: "01",
     title: "Languages",
-    description: "JavaScript, TypeScript, C#, PHP, Python, Java, Dart",
+    description: "TypeScript, JavaScript, C#, Python, SQL, Bash, PHP, Java, Dart",
   },
   {
     number: "02",
     title: "Frontend",
-    description: "HTML5, CSS3, React, Next.js, SvelteKit, Vue",
+    description: "React, Next.js, Astro, SvelteKit, Vue, Tailwind CSS, HTML5, CSS3",
   },
   {
     number: "03",
-    title: "Backend",
-    description: "ASP.NET Core Web API, Laravel, FastAPI, Node.js, REST APIs",
+    title: "Backend & APIs",
+    description: "ASP.NET Core Web API, EF Core, FastAPI, SQLAlchemy, Node.js, Laravel, REST, OpenAPI",
   },
   {
     number: "04",
     title: "Databases",
-    description: "MySQL, Firebase / Firestore",
+    description: "PostgreSQL, MySQL, Oracle Database",
   },
   {
     number: "05",
-    title: "DevOps & Deployment",
-    description: "Docker, GitHub Actions, DigitalOcean, Cloudflare",
+    title: "Testing & DevOps",
+    description: "xUnit, Vitest, Playwright, Docker, GitHub Actions, Azure Container Apps, Cloudflare Pages/Workers, Linux, Git",
   },
   {
     number: "06",
-    title: "Tools & Platforms",
-    description: "Git, GitHub, Linux",
+    title: "Practices",
+    description: "Object-Oriented Programming (OOP), Data Structures & Algorithms, API integration, SDLC, Agile/Scrum, technical documentation",
+  },
+  {
+    number: "07",
+    title: "Security & Networking",
+    description: "JWT authentication, rate limiting, OIDC, CCNA coursework (routing, switching, network security)",
   },
 ];
 
