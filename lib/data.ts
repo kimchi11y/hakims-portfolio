@@ -82,21 +82,21 @@ export const projectsData: Project[] = [
   },
   {
     id: 5,
-    title: "ForenScreen – Image Evidence Verification",
+    title: "ForenScreen – Evidence Verification System",
     description:
-      "Final year project: a web app that checks whether screenshot or image evidence matches a registered original and flags signs of tampering. A FastAPI backend registers originals with SHA-256 and perceptual hashes in PostgreSQL to find near-duplicate matches, and runs forensic checks such as Error Level Analysis, shown side by side in a React dashboard.",
+      "Final year project: a web app and Chrome extension that register screenshots, then tell whether a later copy is original, re-saved or edited. A FastAPI pipeline shortlists candidates with perceptual hashing, then uses OpenCV ORB keypoints and a RANSAC homography to decide the verdict and map altered regions. An append-only, SHA-256 hash-chained chain of custody is enforced by a PostgreSQL trigger, with evidence hashes anchored on Ethereum Sepolia via a Solidity contract.",
     link: "https://github.com/kimchi11y/forenscreen-backend",
     images: ["/forenscreen.png"],
-    tags: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "React", "Tailwind CSS"],
+    tags: ["Python", "FastAPI", "PostgreSQL", "OpenCV", "Solidity", "React", "Tailwind CSS"],
   },
   {
     id: 3,
     title: "Places We've Been",
     description:
-      "Top 10 showcase project at JomLaunch 2026. An open-source family travel scrapbook: an interactive D3 globe that flies to each trip and draws its route, with journals, stories and vlogs, running free on Cloudflare. Photos are re-drawn in the browser so GPS never leaves the device, and the build fails if any location leaks.",
+      "An open-source, self-hostable family travel scrapbook selected to showcase at JomLaunch 2026: an interactive D3 paper globe of family trips with journals and vlogs, running on Cloudflare Workers with D1 and R2. Private by design: sign-in is checked on every request and GPS is stripped from photos, while CI runs 220+ Vitest tests and Docker builds.",
     link: "https://places-weve-been-site.abdulhakim0401.workers.dev/",
     images: ["/places-weve-been.png"],
-    tags: ["Astro", "React", "TypeScript", "D3", "Drizzle ORM", "Cloudflare Workers"],
+    tags: ["Astro", "React", "TypeScript", "D3", "Drizzle ORM", "Cloudflare Workers", "Docker", "Vitest"],
   },
   {
     id: 1,
@@ -163,7 +163,7 @@ export const skillsData: Skill[] = [
   {
     number: "04",
     title: "Databases",
-    description: "PostgreSQL, MySQL, Oracle Database",
+    description: "PostgreSQL, MySQL, SQLite, Oracle Database",
   },
   {
     number: "05",
@@ -190,7 +190,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/hakim-razak-239aaa283",
+    url: "https://www.linkedin.com/in/hakim-razak-dev",
     icon: "linkedin",
   },
   {

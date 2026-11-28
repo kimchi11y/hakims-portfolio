@@ -37,8 +37,9 @@ export function About() {
               volunteer instructor.
             </li>
             <li>
-              Awards: Top 10 at JomLaunch 2026, 3rd place at the MotionU
-              Hackathon and Bronze at Innovatex 2025/26.
+              Awards: 3rd place at the MotionU Hackathon 2024 and Bronze at
+              Innovatex 2025/26. Places We&apos;ve Been was also selected to
+              showcase at JomLaunch 2026.
             </li>
           </ul>
         </div>
