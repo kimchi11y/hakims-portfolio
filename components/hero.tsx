@@ -40,7 +40,11 @@ export function Hero() {
             International Islamic University Malaysia
           </span>{" "}
           building full-stack web applications. I&apos;m currently seeking a
-          six-month software engineering internship (February – August 2027) in{" "}
+          six-month software engineering internship from February 2027 in{" "}
+          <span className="font-semibold text-[var(--foreground)]">
+            Melaka
+          </span>{" "}
+          or{" "}
           <span className="inline-flex items-center gap-1">
             <span className="font-semibold text-[var(--foreground)]">
               Kuala Lumpur, Malaysia
