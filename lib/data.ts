@@ -72,24 +72,6 @@ export const personalData: PersonalData = {
 
 export const projectsData: Project[] = [
   {
-    id: 4,
-    title: "Senabayu – Homestay Booking System",
-    description:
-      "Built a booking REST API with EF Core and PostgreSQL, featuring JWT-secured admin endpoints, rate limiting and OpenAPI/Swagger docs, shipped to Azure Container Apps through GitHub Actions. The React/TypeScript front end and admin dashboard call it through a client generated from the OpenAPI spec and deploy on Cloudflare Pages.",
-    link: "https://senabayu-demo.hakimrazak.com",
-    images: ["/senabayu.png"],
-    tags: ["ASP.NET Core", "C#", "EF Core", "PostgreSQL", "React", "TypeScript", "Docker", "Azure"],
-  },
-  {
-    id: 5,
-    title: "ForenScreen – Evidence Verification System",
-    description:
-      "Final year project: a web app and Chrome extension that register screenshots, then tell whether a later copy is original, re-saved or edited. A FastAPI pipeline shortlists candidates with perceptual hashing, then uses OpenCV ORB keypoints and a RANSAC homography to decide the verdict and map altered regions. An append-only, SHA-256 hash-chained chain of custody is enforced by a PostgreSQL trigger, with evidence hashes anchored on Ethereum Sepolia via a Solidity contract.",
-    link: "https://github.com/kimchi11y/forenscreen-backend",
-    images: ["/forenscreen.png"],
-    tags: ["Python", "FastAPI", "PostgreSQL", "OpenCV", "Solidity", "React", "Tailwind CSS"],
-  },
-  {
     id: 3,
     title: "Places We've Been",
     description:
